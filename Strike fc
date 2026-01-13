@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Strike FC - Strive for Glory</title>
+<style>
+    /* Global Styles */
+    * {margin:0; padding:0; box-sizing:border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;}
+    body {background-color:#0c0c0c; color:#f1c40f;}
+    a {color:#f1c40f; text-decoration:none;}
+    nav {background-color:#111; padding:1rem; display:flex; justify-content:space-between; align-items:center; position:sticky; top:0; z-index:100;}
+    nav .logo {font-size:1.8rem; font-weight:bold;}
+    nav ul {display:flex; list-style:none;}
+    nav ul li {margin-left:1.5rem;}
+    nav ul li a:hover {color:#fff;}
+    header {height:80vh; display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center; background:linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1509395176047-4a66953fd231?auto=format&fit=crop&w=1950&q=80') no-repeat center/cover;}
+    header h1 {font-size:3rem; margin-bottom:1rem;}
+    header p {font-size:1.3rem; max-width:700px;}
+
+    section {padding:4rem 2rem; max-width:1200px; margin:auto;}
+    h2 {text-align:center; margin-bottom:2rem; font-size:2.5rem; border-bottom:2px solid #f1c40f; display:inline-block; padding-bottom:0.5rem;}
+
+    /* Squad */
+    .squad-container {display:flex; flex-wrap:wrap; gap:2rem; justify-content:center;}
+    .player-card {background-color:#111; padding:1.5rem; border-radius:10px; width:250px; box-shadow:0 0 15px #f1c40f; transition:transform 0.3s;}
+    .player-card:hover {transform:scale(1.05);}
+    .player-card h3 {text-align:center; margin-bottom:0.5rem;}
+    .player-card p {margin-bottom:0.3rem;}
+    .stats {margin-top:1rem;}
+    .stats p {font-size:0.9rem;}
+
+    /* Tournaments */
+    .tournament {background-color:#111; padding:1.5rem; margin-bottom:2rem; border-radius:10px; box-shadow:0 0 15px #f1c40f;}
+    .tournament h3 {margin-bottom:0.5rem; text-align:center; color:#f1c40f;}
+    .match {margin-top:0.5rem; border-top:1px solid #f1c40f; padding-top:0.5rem;}
+    .match p {margin:0.3rem 0; font-size:0.9rem;}
+
+    /* Contact */
+    .contact-info {display:flex; flex-direction:column; align-items:center; gap:1rem;}
+    .contact-info a {display:block; font-size:1.2rem;}
+    
+    footer {background-color:#111; text-align:center; padding:1rem; border-top:2px solid #f1c40f; margin-top:2rem;}
+    
+    @media(max-width:768px){
+        nav ul {flex-direction:column;}
+        nav ul li {margin:0.5rem 0;}
+        .squad-container {flex-direction:column; align-items:center;}
+    }
+</style>
+</head>
+<body>
+
+<!-- Navigation -->
+<nav>
+    <div class="logo">Strike FC</div>
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#squad">Squad</a></li>
+        <li><a href="#tournaments">Tournaments</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- Hero Section -->
+<header id="home">
+    <h1>Strike FC</h1>
+    <p>Strive for Glory - Experience the journey of our elite youth football club, showcasing skill, passion, and unmatched teamwork on the field.</p>
+</header>
+
+<!-- Squad Section -->
+<section id="squad">
+    <h2>Our Squad</h2>
+    <div class="squad-container">
+        <!-- Player 1 -->
+        <div class="player-card">
+            <h3>Karthik (Captain)</h3>
+            <p>Position: Forward/Midfield/Defence</p>
+            <p>Playstyle: Aggressive & stylish dribbling, powerful shots, pinpoint passes</p>
+            <div class="stats">
+                <p>Pace: 97</p>
+                <p>Shooting: 95</p>
+                <p>Passing: 96</p>
+                <p>Dribbling: 99</p>
+                <p>Defending: 92</p>
+                <p>Physical: 90</p>
+                <p>Overall: 95</p>
+            </div>
+        </div>
+        <!-- Player 2 -->
+        <div class="player-card">
+            <h3>Immanuel (Co-Captain)</h3>
+            <p>Position: Midfield/Defence</p>
+            <p>Playstyle: Aggressive defending & passing, big presence in the box</p>
+            <div class="stats">
+                <p>Pace: 90</p>
+                <p>Shooting: 90</p>
+                <p>Passing: 85</p>
+                <p>Dribbling: 85</p>
+                <p>Defending: 95</p>
+                <p>Physical: 90</p>
+                <p>Overall: 90</p>
+            </div>
+        </div>
+        <!-- Player 3 -->
+        <div class="player-card">
+            <h3>Jesvin (Vice-Captain)</h3>
+            <p>Position: Midfield/Defence/GK</p>
+            <p>Playstyle: Fast defender, excellent reflexes, passing</p>
+            <div class="stats">
+                <p>Pace: 97</p>
+                <p>Shooting: 95</p>
+                <p>Passing: 92</p>
+                <p>Dribbling: 90</p>
+                <p>Defending: 99</p>
+                <p>Physical: 90</p>
+                <p>Overall: 94</p>
+            </div>
+        </div>
+        <!-- Player 4 -->
+        <div class="player-card">
+            <h3>Gilfred</h3>
+            <p>Position: Forward</p>
+            <p>Playstyle: Stylish skills, dribbling, 1v1, aggressive shooting, link-up play</p>
+            <div class="stats">
+                <p>Pace: 95</p>
+                <p>Shooting: 99</p>
+                <p>Passing: 90</p>
+                <p>Dribbling: 95</p>
+                <p>Defending: 85</p>
+                <p>Physical: 85</p>
+                <p>Overall: 95</p>
+            </div>
+        </div>
+        <!-- Player 5 -->
+        <div class="player-card">
+            <h3>Adlin</h3>
+            <p>Position: Defence</p>
+            <p>Playstyle: Great defending, dribbling, passing</p>
+            <div class="stats">
+                <p>Pace: 92</p>
+                <p>Shooting: 90</p>
+                <p>Passing: 90</p>
+                <p>Dribbling: 90</p>
+                <p>Defending: 93</p>
+                <p>Physical: 80</p>
+                <p>Overall: 90</p>
+            </div>
+        </div>
+        <!-- Player 6 -->
+        <div class="player-card">
+            <h3>Sidharth</h3>
+            <p>Position: Midfield/Defence</p>
+            <p>Playstyle: Excellent passing, weak under pressure</p>
+            <div class="stats">
+                <p>Pace: 80</p>
+                <p>Shooting: 85</p>
+                <p>Passing: 95</p>
+                <p>Dribbling: 90</p>
+                <p>Defending: 85</p>
+                <p>Physical: 85</p>
+                <p>Overall: 88</p>
+            </div>
+        </div>
+        <!-- Player 7 -->
+        <div class="player-card">
+            <h3>Daniel</h3>
+            <p>Position: Defence</p>
+            <p>Playstyle: Great defending, strong physical presence</p>
+            <div class="stats">
+                <p>Pace: 85</p>
+                <p>Shooting: 80</p>
+                <p>Passing: 85</p>
+                <p>Dribbling: 80</p>
+                <p>Defending: 90</p>
+                <p>Physical: 90</p>
+                <p>Overall: 86</p>
+            </div>
+        </div>
+        <!-- Player 8 -->
+        <div class="player-card">
+            <h3>Madhav</h3>
+            <p>Position: Defence/GK</p>
+            <p>Playstyle: Great reflexes, excellent defending</p>
+            <div class="stats">
+                <p>Pace: 95</p>
+                <p>Shooting: 85</p>
+                <p>Passing: 82</p>
+                <p>Dribbling: 82</p>
+                <p>Defending: 92</p>
+                <p>Physical: 85</p>
+                <p>Overall: 88</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Tournaments Section -->
+<section id="tournaments">
+    <h2>Tournaments</h2>
+
+    <!-- Tournament 1 -->
+    <div class="tournament">
+        <h3>5s Tournament 2010 - 30 Sep 2025</h3>
+        <p>Location: Green Arena Turf, Velappaya</p>
+        <div class="match">
+            <p>Match vs Attore FC: 1-2 Loss</p>
+            <p>Karthik scored 1 goal (solo goal of tournament)</p>
+            <p>Team played excellently despite poor turf conditions causing slips</p>
+        </div>
+    </div>
+
+    <!-- Tournament 2 -->
+    <div class="tournament">
+        <h3>Elclassico Tournament 2007/08 - 1 Oct 2025</h3>
+        <p>Location: Turf Chembumkav, East Fort, Kizhakkumpatuukara</p>
+        <div class="match">
+            <p>Match vs Thope FC: 0-2 Loss</p>
+            <p>Jesvin made crucial saves; team targeted aggressively by opponents</p>
+            <p>Team played well against older opponents; minor injuries occurred</p>
+        </div>
+    </div>
+
+    <!-- Tournament 3 -->
+    <div class="tournament">
+        <h3>3s Football Tournament 16 Teams - 26 Oct 2025</h3>
+        <p>Location: Keltron Ground, Thrissur</p>
+        <div class="match">
+            <p>Match 1: 3-1 Win vs Opponent - Goals by Karthik, Immanuel, Gilfred</p>
+            <p>Match 2: 4-2 Win vs Opponent - Goals: Karthik 2, Gilfred 2</p>
+            <p>Semi-final: 2-3 Loss - Goals: Karthik 1, Immanuel 1</p>
+            <p>Poor ground conditions, minor slips/injuries, strong team effort</p>
+        </div>
+    </div>
+
+</section>
+
+<!-- Contact Section -->
+<section id="contact">
+    <h2>Contact Us</h2>
+    <div class="contact-info">
+        <a href="tel:+918075242084">+91 8075242084</a>
+        <a href="tel:+918281968602">+91 82819 68602</a>
+        <a href="https://www.instagram.com/strikefutbolclub" target="_blank">@strikefutbolclub</a>
+    </div>
+</section>
+
+<footer>
+    &copy; 2026 Strike FC | Strive for Glory
+</footer>
+
+</body>
+</html>
